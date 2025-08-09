@@ -60,14 +60,6 @@ Experimenting with new microcontrollers, simulation tools, and automation system
 
 ---
 
-## 📊 GitHub Stats
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight" alt="Top Languages" />
-</p>
-
----
-
 ## Currently Learning
 "Mastering Embedded Linux for edge devices"
 
@@ -80,7 +72,4 @@ Experimenting with new microcontrollers, simulation tools, and automation system
 
 ## 📫 Connect With Me
 [<img align="left" alt="LinkedIn" width="30px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />].www.linkedin.com/in/meerabnadeem
-[<img align="left" alt="GitHub" width="30px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/github.svg" />](https://github.com/YOUR_GITHUB_USERNAME)
 
-  💡 *“Innovation comes from curiosity, persistence, and the courage to build.”*
-</p>
